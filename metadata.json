@@ -1,0 +1,6 @@
+{
+  "name": "Русский с нуля",
+  "description": "Azərbaycanda 5-ci sinif şagirdləri üçün Русский язык 5 dərsliyi üzrə interaktiv oxu və əl yazısı məşqləri.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
